@@ -1,5 +1,3 @@
-# Multi-Nodes Deployment
-
 ## Networking Infrastructure
 
 The networking in this deployment is based on LinuxBridge but OVS is also supported. For the tenant isolation, Vxlan is used by default. All parameters can be modified in neutron and nova configurations.
