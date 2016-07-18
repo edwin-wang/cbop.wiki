@@ -74,17 +74,19 @@ In this guide, the external/public network is 192.168.0.0/24. The internal/priva
 
 10. Set IP address for en0 and eth0 by editing /etc/network/interfaces.
 
-   > auto en0
-   > iface en0 inet static
-   > address 192.168.1.101
-   > netmask 255.255.255.0
-   > gateway 192.168.1.1
-   > dns-nameserver 192.168.1.1
-   >
-   > auto eth0
-   > iface eth0 inet static
-   > address 172.0.0.11
-   > netmask 255.255.255.0
+   ```
+   auto en0
+   iface en0 inet static
+   address 192.168.1.101
+   netmask 255.255.255.0
+   gateway 192.168.1.1
+   dns-nameserver 192.168.1.1
+   
+   auto eth0
+   iface eth0 inet static
+   address 172.0.0.11
+   netmask 255.255.255.0
+   ```
 
 11. Set host name in /etc/hostname and write all node entities in /etc/hosts.
 
@@ -96,10 +98,12 @@ In this guide, the external/public network is 192.168.0.0/24. The internal/priva
 
    Set node entities in /etc/hosts with IP addresses for internal/private network, for example
 
-   > \# OpenPOWER OpenStack cluster
-   > 172.0.0.11      op-controller	**controller**
-   > 172.0.0.21      op-compute-01
-   > 172.0.0.22      op-compute-02
+   ```
+   # OpenPOWER OpenStack cluster
+   172.0.0.11      op-controller      **controller**
+   172.0.0.21      op-compute-01
+   172.0.0.22      op-compute-02
+   ```
 
    Notice that leave the `controller` at the end of the controller line.
 
