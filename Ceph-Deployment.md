@@ -2,7 +2,7 @@
 
 In this reference configuration, ceph cluster will be configured with 2 network interfaces. One is for public network; anther is for private network.
 
-![Network Figure](https://raw.githubusercontent.com/edwin-wang/cbop-image/master/ceph.png)
+![Network Figure](https://raw.githubusercontent.com/edwin-wang/cbop-image/master/network.png)
 
 
 
