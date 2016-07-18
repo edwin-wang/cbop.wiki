@@ -43,3 +43,17 @@ In this configuration, the core services will be included as follows. The dashbo
 Support list for OpenStack,
 
 - Mitaka
+
+### Ceph
+
+Major Ceph common packages are all supported within Ubuntu. This configuration will deploy Ceph cluster with ceph-deploy tool.
+
+* ceph-mon
+* ceph-osd
+* ceph-mds
+* ceph-admin
+* ceph-rgw
+
+Support list for Ubuntu,
+
+- Jewel
