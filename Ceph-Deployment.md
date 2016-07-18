@@ -1,0 +1,74 @@
+## Networking Infrastructure
+
+In this reference configuration, ceph cluster will be configured with 2 network interfaces. One is for public network; anther is for private network.
+
+![Network Figure](https://raw.githubusercontent.com/edwin-wang/cbop-image/master/network.png)
+
+
+
+## Installation Guide
+
+In this guide, the public network is 192.168.0.0/24. The private network is 172.0.0.0/24.
+
+### Node Preparation
+
+Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
+
+
+### Deployment System
+
+1. Install ansible and git.
+
+   ```shell
+   sudo apt install ansible git -y
+   ```
+
+2. Clone the repository.
+
+   ```shell
+   git clone https://github.com/edwin-wang/cbop
+   ```
+
+3. Modify cbop/ansible/ansible_hosts and set root password.
+
+   In ansible_hosts, use the IP addresses of external/public network.
+
+   For example,
+
+   ```yaml
+   [all:vars]
+   ansible_ssh_user=root
+   ansible_ssh_pass=PASSWORD
+
+   [cbop:children]
+   cbop-repo
+   cbop-controller
+   cbop-compute
+
+   [cbop-ceph]
+   ceph-mon ansible_ssh_host=192.168.1.145 ENABLE_REPO=False
+   ```
+   Replace `PASSWORD` with your root password. Change IP address and hostname in 'chop-repo', 'cbop-ceph' sections as well.
+
+4. Ensure ssh connection between deployment system and each nodes.
+
+   ```shell
+   ssh-keygen
+   ssh-copy-id NODE
+   ```
+   Replace `NODE` to each node name.
+
+5. Modify ansible/group_vars/cbop.yml for customization. 
+
+   Change node information in Ceph secton.
+
+6. Deploy Ceph cluster.
+
+   ```shell
+   cd cbop/ansible
+   ansible-playbook -i ansible_hosts cbop-ceph.yml
+   ```
+
+9. Wait until deployment finishes.
+
+
