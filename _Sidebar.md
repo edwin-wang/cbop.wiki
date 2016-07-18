@@ -1,6 +1,6 @@
 - [Introduction](https://github.com/edwin-wang/cbop/wiki)
 - [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup)
 - OpenStack Deployment
- - [Multi Nodes](https://github.com/edwin-wang/cbop/wiki/OpenStack-Multi-Nodes-Deployment)
  - All in One
+ - [Multi Nodes](https://github.com/edwin-wang/cbop/wiki/OpenStack-Multi-Nodes-Deployment)
 - [Ceph Deployment](https://github.com/edwin-wang/cbop/wiki/Ceph-Deployment)
