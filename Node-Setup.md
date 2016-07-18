@@ -1,12 +1,11 @@
-# Controller/Compute Node
-
 1. Install OS (Ubuntu Server LTS).
 
-2. Update system.
+2. Update system and install python.
 
    ```shell
    sudo apt update
    sudo apt upgrade -y
+   sudo apt install python -y
    ```
 
 3. Reboot system.
