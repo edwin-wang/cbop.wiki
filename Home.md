@@ -2,6 +2,7 @@
 
 This project is to deploy cloud environment for OpenPOWER-based system with OpenStack and Ceph. It also provides a reference cloud configuration for OpenPOWER.
 
+![OpenPOWER Ready](https://raw.githubusercontent.com/edwin-wang/cbop-image/master/op_ready.png)
 
 ## System Planning
 
