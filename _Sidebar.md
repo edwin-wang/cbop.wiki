@@ -1,4 +1,4 @@
-- [Introduction](https://github.com/edwin-wang/cbop/wiki)
+- [Home](https://github.com/edwin-wang/cbop/wiki)
 - [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup)
 - OpenStack Deployment
  - All in One
