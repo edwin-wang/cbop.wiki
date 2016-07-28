@@ -56,11 +56,12 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
    ssh-keygen
    ssh-copy-id NODE
    ```
-   Replace `NODE` to each node name.
+   Replace `NODE` to each node name including the node itself.
 
 5. Modify ansible/group_vars/cbop.yml for customization. 
 
    Change node information in Ceph secton.
+   Make sure all hostname in ansible/group_vars/cbop.yml and ansible_hosts is same as the name in /etc/hosts on each nodes.
 
 6. Deploy Ceph cluster.
 
