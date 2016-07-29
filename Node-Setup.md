@@ -5,7 +5,6 @@
    ```shell
    sudo apt update
    sudo apt upgrade -y
-   sudo apt install python -y
    ```
 
 3. Reboot system.
