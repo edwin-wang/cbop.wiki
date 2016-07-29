@@ -84,7 +84,7 @@
 
    ```
    # OpenPOWER OpenStack cluster
-   172.0.0.11      op-controller      *controller*
+   172.0.0.11      op-controller      controller
    172.0.0.21      op-compute-01
    172.0.0.22      op-compute-02
 
