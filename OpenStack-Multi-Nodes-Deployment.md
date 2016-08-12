@@ -68,6 +68,8 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
    ```
    Replace `NODE` to each node name.
 
+   Or set environment varible `ANSIBLE_HOST_KEY_CHECKING=False`.
+
 5. Modify ansible/group_vars/cbop.yml for customizaton. 
 
    Change `NOVNCPROXY_BASE_URL_IP` to external/public IP address of controller node.
