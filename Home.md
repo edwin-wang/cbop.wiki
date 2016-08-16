@@ -61,4 +61,5 @@ Support list for Ubuntu,
 
 ## Demo
 OpenStack
+- YouTube: https://youtu.be/atXMB3q58KQ
 - Youku: http://v.youku.com/v_show/id_XMTY4NzM4OTU2OA==.html
