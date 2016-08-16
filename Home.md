@@ -58,3 +58,7 @@ Major Ceph common packages are all supported within Ubuntu. This configuration w
 Support list for Ubuntu,
 
 - Jewel
+
+## Demo
+OpenStack
+- Youku: http://v.youku.com/v_show/id_XMTY4NzM4OTU2OA==.html
