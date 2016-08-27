@@ -20,6 +20,7 @@ For Ubuntu, LTS version is recommeded for its deployment.
 
 Support list for Ubuntu,
 
+- Ubuntu 14.04 LTS
 - Ubuntu 16.04 LTS
 
 
