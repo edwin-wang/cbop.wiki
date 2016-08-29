@@ -58,6 +58,16 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
    ```
    Replace `NODE` to each node name including the node itself.
 
+5. Ensure ssh connection between first node and other nodes.
+
+In Ceph deployment, this tool will install deployment tools on first node. And then the first tool will be used to deploy the whole ceph environment to other nodes.
+
+   ```shell
+   ssh-keygen
+   ssh-copy-id OTHER_NODE
+   ```
+   Replace `OTHER_NODE` to each node name including the node itself.
+
 5. Modify ansible/group_vars/cbop.yml for customization. 
 
    Change node information in Ceph secton.
