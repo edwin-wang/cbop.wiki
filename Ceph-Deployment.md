@@ -60,7 +60,7 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
 
 5. Ensure ssh connection between first node and other nodes.
 
-In Ceph deployment, this tool will install deployment tools on first node. And then the first tool will be used to deploy the whole ceph environment to other nodes.
+   In Ceph deployment, this tool will install deployment tools on first node. And then the first tool will be used to deploy the whole ceph environment to other nodes.
 
    ```shell
    ssh-keygen
@@ -68,19 +68,19 @@ In Ceph deployment, this tool will install deployment tools on first node. And t
    ```
    Replace `OTHER_NODE` to each node name including the node itself.
 
-5. Modify ansible/group_vars/cbop.yml for customization. 
+6. Modify ansible/group_vars/cbop.yml for customization. 
 
    Change node information in Ceph secton.
 
    Make sure all hostname in ansible/group_vars/cbop.yml and ansible_hosts is same as the name in /etc/hosts on each nodes.
 
-6. Deploy Ceph cluster.
+7. Deploy Ceph cluster.
 
    ```shell
    cd cbop/ansible
    ansible-playbook -i ansible_hosts cbop-ceph.yml
    ```
 
-9. Wait until deployment finishes.
+8. Wait until deployment finishes.
 
 
