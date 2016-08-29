@@ -14,6 +14,8 @@ In this guide, the public network is 192.168.0.0/24. The private network is 172.
 
 Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
 
+In Ceph deployment, this tool will install deployment tools on first node. And then the first tool will be used to deploy the whole ceph environment to other nodes.
+
 
 ### Deployment System
 
@@ -31,7 +33,10 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
 
 3. Modify cbop/ansible/ansible_hosts and set root password.
 
-   In ansible_hosts, use the IP addresses of external/public network.
+   In ansible_hosts, 
+   - use the IP addresses of external/public network.
+   - change ssh username and password.
+   - set ceph first node in cbop-ceph section. 
 
    For example,
 
@@ -48,7 +53,7 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
    [cbop-ceph]
    ceph-mon ansible_ssh_host=192.168.1.145 ENABLE_REPO=False
    ```
-   Replace `PASSWORD` with your root password. Change IP address and hostname in 'chop-repo', 'cbop-ceph' sections as well.
+   Replace `PASSWORD` with your root password. Change IP address and hostname in 'chop-repo', 'cbop-ceph' sections as well. In this example, the first node of ceph is monitor node.
 
 4. Ensure ssh connection between deployment system and each nodes.
 
@@ -59,8 +64,6 @@ Refer to [Node Setup](https://github.com/edwin-wang/cbop/wiki/Node-Setup).
    Replace `NODE` to each node name including the node itself.
 
 5. Ensure ssh connection between first node and other nodes.
-
-   In Ceph deployment, this tool will install deployment tools on first node. And then the first tool will be used to deploy the whole ceph environment to other nodes.
 
    ```shell
    ssh-keygen
