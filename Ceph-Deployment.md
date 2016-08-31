@@ -77,6 +77,22 @@ In Ceph deployment, this tool will install deployment tools on first node. And t
 
    Make sure all hostname in ansible/group_vars/cbop.yml and ansible_hosts is same as the name in /etc/hosts on each nodes.
 
+   Change all $var$ to the settings for your environment.
+
+   For example,
+
+   ```yaml
+   # Variables for Ceph
+   CEPH_PUBLIC: 192.168.1.0/24
+   CEPH_CLUSTER: 172.30.0.0/24
+   CEPH_NODES: ceph-node-0{1..3}
+   CEPH_MON: ceph-node-01
+   CEPH_OSD: ceph-node-01:sd{a,b} ceph-node-02:sd{a,b} ceph-node-03:sd{a,b}
+   CEPH_ADMIN: ceph-node-0{1..3}
+   CEPH_MDS: ceph-node-01
+   CEPH_RGW: ceph-node-01
+   ```
+
 7. Deploy Ceph cluster.
 
    ```shell
