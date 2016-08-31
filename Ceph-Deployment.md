@@ -73,11 +73,9 @@ In Ceph deployment, this tool will install deployment tools on first node. And t
 
 6. Modify ansible/group_vars/cbop.yml for customization. 
 
-   Change node information in Ceph secton.
-
    Make sure all hostname in ansible/group_vars/cbop.yml and ansible_hosts is same as the name in /etc/hosts on each nodes.
 
-   Change all $var$ to the settings for your environment.
+   Change node information in Ceph secton. Change all $var$ to the settings for your environment.
 
    For example,
 
