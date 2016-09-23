@@ -7,6 +7,8 @@
    sudo apt upgrade -y
    ```
 
+   Note: For Ubuntu 14.04, you have to install ansible from Ansible PPA. Refer to - http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu.   
+
 3. Reboot system.
 
 4. Set password for root to enable root account.
